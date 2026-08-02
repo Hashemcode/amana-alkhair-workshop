@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<!-- Scroll-reveal only hides content when JS is available to un-hide it. -->
+<script>document.documentElement.className+=" js";</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141619'/%3E%3Cpath d='M8 20h16M11 20l1.6-5.2a2 2 0 0 1 1.9-1.4h3a2 2 0 0 1 1.9 1.4L21 20' stroke='%23ff6a1a' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='22.5' r='1.8' fill='%23ff6a1a'/%3E%3Ccircle cx='20' cy='22.5' r='1.8' fill='%23ff6a1a'/%3E%3C/svg%3E">
 
 <script type="application/ld+json">
@@ -29,6 +31,8 @@
     "postalCode": "34626",
     "addressCountry": "SA"
   },
+  "geo": { "@type": "GeoCoordinates", "latitude": 26.260179, "longitude": 50.200392 },
+  "hasMap": "https://maps.google.com/?cid=10504266300730621139",
   "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.1", "bestRating": "5" },
   "paymentAccepted": "Cash, Credit Card, Debit Card, Contactless NFC",
   "sameAs": ["https://www.tiktok.com/@mizan.al.khair"],
@@ -292,9 +296,10 @@
 
     <div class="loc-grid">
       <div class="map-card reveal">
+        <!-- Pin is the workshop's exact coordinates from its Google listing (26.260179, 50.200392). -->
         <iframe
           title="خريطة موقع ورشة أمانة الخير"
-          src="https://maps.google.com/maps?q=7662%2B345%20Makkah%20Al%20Mukarramah%20St%2C%20Sinayiat%20Al%20Thuqba%2C%20Al%20Khobar%2034626%2C%20Saudi%20Arabia&t=m&z=16&output=embed&iwloc=near"
+          src="https://maps.google.com/maps?q=26.260179,50.200392&t=m&z=17&hl=ar&output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
 
@@ -324,7 +329,7 @@
           <span data-en="7662+345, Makkah Al Mukarramah St, Sinayiat Al Thuqba, Al Khobar 34626, Saudi Arabia">شارع مكة المكرمة، صناعية الثقبة، الخبر 34626، المملكة العربية السعودية — الرمز 7662+345</span>
         </address>
 
-        <a class="btn btn-ghost full" href="https://www.google.com/maps/search/?api=1&query=7662%2B345%20Makkah%20Al%20Mukarramah%20St%2C%20Sinayiat%20Al%20Thuqba%2C%20Al%20Khobar%2034626%2C%20Saudi%20Arabia" target="_blank" rel="noopener" data-en="Open in Google Maps">افتح في خرائط قوقل</a>
+        <a class="btn btn-ghost full" href="https://maps.google.com/?cid=10504266300730621139" target="_blank" rel="noopener" data-en="Open in Google Maps">افتح في خرائط قوقل</a>
       </div>
     </div>
   </div>
@@ -356,7 +361,7 @@
         </span>
       </a>
 
-      <a class="contact-card reveal" href="https://www.google.com/maps/search/?api=1&query=7662%2B345%20Makkah%20Al%20Mukarramah%20St%2C%20Sinayiat%20Al%20Thuqba%2C%20Al%20Khobar%2034626%2C%20Saudi%20Arabia" target="_blank" rel="noopener">
+      <a class="contact-card reveal" href="https://maps.google.com/?cid=10504266300730621139" target="_blank" rel="noopener">
         <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
         <span class="c-body">
           <b data-en="Address">العنوان</b>

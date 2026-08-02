@@ -182,7 +182,8 @@
           io.unobserve(entry.target);
         }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      // expand downward so items start animating just before they scroll into view
+    }, { rootMargin: '0px 0px 140px 0px', threshold: 0 });
     revealables.forEach(function (el) { io.observe(el); });
   } else {
     revealables.forEach(function (el) { el.classList.add('in'); });
