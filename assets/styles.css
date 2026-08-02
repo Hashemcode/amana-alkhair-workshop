@@ -395,6 +395,10 @@ html[dir="rtl"] .hours td{text-align:start;direction:rtl}
 @media (min-width:520px){.fab-label{display:inline}}
 
 /* ---------------- Reveal on scroll ---------------- */
+/* Above the fold never waits on JS — the hero paints with the first frame. */
+.hero-anim{animation:heroIn .5s ease both}
+@keyframes heroIn{from{opacity:.35;transform:translateY(10px)}to{opacity:1;transform:none}}
+
 /* Hidden only when JS is there to reveal them — no JS, no blank page. */
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .45s ease, transform .45s ease}
 .js .reveal.in{opacity:1;transform:none}
