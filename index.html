@@ -296,10 +296,14 @@
 
     <div class="loc-grid">
       <div class="map-card reveal">
-        <!-- Pin is the workshop's exact coordinates from its Google listing (26.260179, 50.200392). -->
+        <!--
+          Queries the workshop's own Google listing by name so the pin shows the
+          business (not just the street). Its coordinates are 26.260179, 50.200392;
+          the "Open in Google Maps" button below uses the listing's permanent CID.
+        -->
         <iframe
           title="خريطة موقع ورشة أمانة الخير"
-          src="https://maps.google.com/maps?q=26.260179,50.200392(%D8%B4%D8%B1%D9%83%D8%A9+%D8%A3%D9%85%D8%A7%D9%86%D8%A9+%D8%A7%D9%84%D8%AE%D9%8A%D8%B1+%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9+%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA)&t=m&z=17&hl=ar&output=embed"
+          src="https://maps.google.com/maps?q=%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A3%D9%85%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AE%D8%A8%D8%B1&t=m&z=17&hl=ar&output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
 
